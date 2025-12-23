@@ -1,0 +1,1 @@
+WakeWords = ["Jack","جک"]

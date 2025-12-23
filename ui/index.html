@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Voice Command UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>🎙 Voice Command</h2>
+
+    <button id="recordBtn">
+      Start Recording
+    </button>
+    <button id="stopBtn" disabled>
+        Stop Recording
+    </button>
+
+
+    <div class="output">
+      <p><strong>Recognized Text:</strong></p>
+      <div id="textBox">---</div>
+
+      <p><strong>Parsed Command:</strong></p>
+      <div id="commandBox">---</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
